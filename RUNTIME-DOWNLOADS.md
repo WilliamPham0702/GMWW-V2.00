@@ -46,4 +46,4 @@ Không có gói QA còn hiệu lực.
 
 **5 Runtime mới nhất, 3 IPA mới nhất** được đưa lên đầu để dễ tải. Các file cũ vẫn có thể tồn tại vì chính sách bảo vệ 14 ngày, rollback và tag tham chiếu. Việc ẩn khỏi kho tải nhanh **không xóa file trên GitHub**.
 
-**35 phiên bản Runtime duy nhất** đã được tìm thấy trên Releases.
+**23 phiên bản Runtime duy nhất** đã được tìm thấy trên Releases.
