@@ -36,7 +36,12 @@
 
 > **CẢNH BÁO:** QA là file thử nghiệm chưa phát hành, có thể mới hơn Server và gây lệch phiên bản. ZIP chỉ dành cho kiểm thử độc lập; KHÔNG dùng .gmwwupdate QA để cập nhật ứng dụng đang chơi.
 
-Không có gói QA còn hiệu lực.
+| QA — KHÔNG CÀI | Tệp kiểm thử gốc | SHA-256 ZIP | Trạng thái |
+|:--|:--|:--|:--|
+| **V3.325 — QA / KHÔNG CÀI** | [Tệp ZIP kiểm thử](https://github.com/WilliamPham0702/GMWW-V2.00/actions/runs/45323602298/artifacts/14888627293) (chứa .gmwwupdate) | `5a1c9ed6259026de490284054cb14ebb94f8c0dcd30867377e256efdadfa8409` (ZIP) | Hết hạn: 2027-02-22; **chưa phát hành Production** |
+| **V3.324 — QA / KHÔNG CÀI** | [Tệp ZIP kiểm thử](https://github.com/WilliamPham0702/GMWW-V2.00/actions/runs/44857321407/artifacts/14688192563) (chứa .gmwwupdate) | `859316ca1a94465ae307c59f649916d75e2434779ca68e78633cb2fca95e28f0` (ZIP) | Hết hạn: 2027-02-19; **chưa phát hành Production** |
+| **V3.323 — QA / KHÔNG CÀI** | [Tệp ZIP kiểm thử](https://github.com/WilliamPham0702/GMWW-V2.00/actions/runs/44848888302/artifacts/14684107292) (chứa .gmwwupdate) | `8a01d5920827cef43b17f99821ab1f280a9a76ac545a0b1b9968b2ceb66b563a` (ZIP) | Hết hạn: 2027-02-19; **chưa phát hành Production** |
+| **V3.322 — QA / KHÔNG CÀI** | [Tệp ZIP kiểm thử](https://github.com/WilliamPham0702/GMWW-V2.00/actions/runs/43586291330/artifacts/14110442865) (chứa .gmwwupdate) | `c680116cb5e95c26b2b4a7cd889e4a88d7d667281947ee1e13158c2e857ffa5b` (ZIP) | Hết hạn: 2027-02-12; **chưa phát hành Production** |
 
 ## 5. LỊCH SỬ VÀ CHÍNH SÁCH
 
@@ -46,4 +51,4 @@ Không có gói QA còn hiệu lực.
 
 **5 Runtime mới nhất, 3 IPA mới nhất** được đưa lên đầu để dễ tải. Các file cũ vẫn có thể tồn tại vì chính sách bảo vệ 14 ngày, rollback và tag tham chiếu. Việc ẩn khỏi kho tải nhanh **không xóa file trên GitHub**.
 
-**23 phiên bản Runtime duy nhất** đã được tìm thấy trên Releases.
+**9 phiên bản Runtime duy nhất** đã được tìm thấy trên Releases.
